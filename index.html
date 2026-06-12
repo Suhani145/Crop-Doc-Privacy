@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>CropDoc — Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet"/>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --forest:   #1B4332;
+    --forest-m: #2D6A4F;
+    --forest-l: #40916C;
+    --cream:    #FEFAE0;
+    --cream-d:  #F0E8C0;
+    --gold:     #D4A017;
+    --gold-l:   #F0C040;
+    --ink:      #1A1A1A;
+    --ink-m:    #3D3D3D;
+    --ink-l:    #6B6B6B;
+    --white:    #FFFFFF;
+    --radius:   10px;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'Inter', sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    line-height: 1.75;
+    font-size: 16px;
+  }
+
+  /* ── Header ─────────────────────────────────────── */
+  header {
+    background: var(--forest);
+    position: relative;
+    overflow: hidden;
+    padding: 72px 24px 60px;
+    text-align: center;
+  }
+
+  header::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='80' height='80' viewBox='0 0 80 80'%3E%3Cpath d='M40 10 Q55 25 40 40 Q25 55 40 70' stroke='%2340916C' stroke-width='0.6' fill='none' opacity='0.35'/%3E%3Cpath d='M10 40 Q25 25 40 40 Q55 55 70 40' stroke='%2340916C' stroke-width='0.6' fill='none' opacity='0.35'/%3E%3Ccircle cx='40' cy='40' r='2' fill='%2340916C' opacity='0.2'/%3E%3C/svg%3E");
+    background-size: 80px 80px;
+    opacity: 1;
+  }
+
+  .header-inner { position: relative; z-index: 1; max-width: 780px; margin: 0 auto; }
+
+  .logo-mark {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 28px;
+  }
+
+  .logo-leaf {
+    width: 42px; height: 42px;
+    background: var(--gold);
+    border-radius: 50% 10% 50% 10%;
+    display: flex; align-items: center; justify-content: center;
+    transform: rotate(-20deg);
+    flex-shrink: 0;
+  }
+
+  .logo-leaf svg { transform: rotate(20deg); }
+
+  .logo-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--white);
+    letter-spacing: 0.02em;
+  }
+
+  .logo-text span { color: var(--gold-l); }
+
+  header h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 6vw, 58px);
+    font-weight: 700;
+    color: var(--white);
+    line-height: 1.15;
+    margin-bottom: 16px;
+  }
+
+  header h1 em {
+    font-style: italic;
+    color: var(--gold-l);
+  }
+
+  .header-sub {
+    font-size: 15px;
+    color: rgba(255,255,255,0.65);
+    letter-spacing: 0.04em;
+    margin-bottom: 32px;
+  }
+
+  .effective-badge {
+    display: inline-block;
+    background: rgba(212,160,23,0.18);
+    border: 1px solid rgba(212,160,23,0.4);
+    color: var(--gold-l);
+    font-size: 13px;
+    font-weight: 500;
+    padding: 6px 18px;
+    border-radius: 99px;
+    letter-spacing: 0.05em;
+  }
+
+  /* ── Academic band ───────────────────────────────── */
+  .academic-band {
+    background: var(--forest-m);
+    padding: 18px 24px;
+    text-align: center;
+  }
+
+  .academic-band p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.75);
+    letter-spacing: 0.03em;
+  }
+
+  .academic-band strong { color: var(--gold-l); font-weight: 600; }
+
+  /* ── Layout ─────────────────────────────────────── */
+  .page-wrap {
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 24px 80px;
+  }
+
+  /* ── Botanical divider ───────────────────────────── */
+  .botanical {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin: 52px 0 44px;
+  }
+
+  .botanical-line {
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--forest-l), transparent);
+  }
+
+  .botanical svg { flex-shrink: 0; }
+
+  /* ── Intro block ─────────────────────────────────── */
+  .intro-block {
+    background: var(--white);
+    border-left: 4px solid var(--forest-l);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    padding: 28px 32px;
+    margin-bottom: 40px;
+    font-size: 15.5px;
+    color: var(--ink-m);
+    line-height: 1.8;
+  }
+
+  /* ── Sections ────────────────────────────────────── */
+  .section { margin-bottom: 44px; }
+
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 18px;
+  }
+
+  .section-num {
+    width: 36px; height: 36px;
+    background: var(--forest);
+    color: var(--white);
+    border-radius: 50%;
+    font-size: 13px;
+    font-weight: 600;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+    font-family: 'Inter', sans-serif;
+  }
+
+  .section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 600;
+    color: var(--forest);
+    line-height: 1.25;
+  }
+
+  .section p {
+    font-size: 15px;
+    color: var(--ink-m);
+    line-height: 1.85;
+    margin-bottom: 14px;
+  }
+
+  .section p:last-child { margin-bottom: 0; }
+
+  /* ── Info cards grid ─────────────────────────────── */
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin: 20px 0;
+  }
+
+  .info-card {
+    background: var(--white);
+    border: 1px solid var(--cream-d);
+    border-radius: var(--radius);
+    padding: 20px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .info-card::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 3px;
+    background: var(--forest-l);
+  }
+
+  .info-card .card-icon {
+    font-size: 26px;
+    margin-bottom: 10px;
+    display: block;
+  }
+
+  .info-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--forest);
+    margin-bottom: 6px;
+  }
+
+  .info-card p {
+    font-size: 13.5px;
+    color: var(--ink-l);
+    line-height: 1.6;
+    margin: 0;
+  }
+
+  /* ── List items ──────────────────────────────────── */
+  .policy-list {
+    list-style: none;
+    margin: 14px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .policy-list li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 15px;
+    color: var(--ink-m);
+    line-height: 1.7;
+  }
+
+  .policy-list li::before {
+    content: '';
+    width: 7px; height: 7px;
+    background: var(--gold);
+    border-radius: 50%;
+    margin-top: 8px;
+    flex-shrink: 0;
+  }
+
+  /* ── Highlight box ───────────────────────────────── */
+  .highlight-box {
+    background: #EBF5EE;
+    border: 1px solid #A8D5B5;
+    border-radius: var(--radius);
+    padding: 20px 24px;
+    margin: 20px 0;
+    font-size: 15px;
+    color: var(--forest);
+    line-height: 1.75;
+  }
+
+  .highlight-box strong { color: var(--forest); font-weight: 600; }
+
+  /* ── Warning box ─────────────────────────────────── */
+  .warn-box {
+    background: #FFF8E7;
+    border: 1px solid #E8C97A;
+    border-radius: var(--radius);
+    padding: 20px 24px;
+    margin: 20px 0;
+    font-size: 15px;
+    color: #7A5000;
+    line-height: 1.75;
+  }
+
+  /* ── Contact card ────────────────────────────────── */
+  .contact-card {
+    background: var(--forest);
+    border-radius: 16px;
+    padding: 40px;
+    text-align: center;
+    margin-top: 52px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .contact-card::after {
+    content: '';
+    position: absolute;
+    bottom: -30px; right: -30px;
+    width: 120px; height: 120px;
+    border-radius: 50% 10% 50% 10%;
+    background: rgba(212,160,23,0.15);
+    transform: rotate(-20deg);
+  }
+
+  .contact-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--white);
+    margin-bottom: 10px;
+  }
+
+  .contact-card p {
+    font-size: 14.5px;
+    color: rgba(255,255,255,0.65);
+    margin-bottom: 28px;
+    max-width: 460px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* ── GitHub button ───────────────────────────────── */
+  .gh-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: var(--gold);
+    color: var(--forest);
+    font-family: 'Inter', sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    padding: 14px 32px;
+    border-radius: 99px;
+    border: none;
+    cursor: pointer;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+    position: relative;
+    z-index: 1;
+  }
+
+  .gh-btn:hover {
+    background: var(--gold-l);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.25);
+  }
+
+  .gh-btn:active { transform: translateY(0); }
+
+  .gh-btn svg { width: 20px; height: 20px; flex-shrink: 0; }
+
+  /* ── Footer ─────────────────────────────────────── */
+  footer {
+    background: var(--forest);
+    padding: 28px 24px;
+    text-align: center;
+  }
+
+  footer p {
+    font-size: 13px;
+    color: rgba(255,255,255,0.45);
+    line-height: 1.7;
+  }
+
+  footer strong { color: rgba(255,255,255,0.7); }
+
+  /* ── Divider line ────────────────────────────────── */
+  .thin-rule {
+    height: 1px;
+    background: var(--cream-d);
+    margin: 36px 0;
+    border: none;
+  }
+
+  /* ── Responsive ──────────────────────────────────── */
+  @media (max-width: 600px) {
+    header { padding: 52px 20px 44px; }
+    .contact-card { padding: 28px 20px; }
+    .intro-block { padding: 20px; }
+    .cards-grid { grid-template-columns: 1fr; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .gh-btn { transition: none; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ── Header ──────────────────────────────────────────────────────── -->
+<header>
+  <div class="header-inner">
+    <div class="logo-mark">
+      <div class="logo-leaf">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M12 22C12 22 4 16 4 9C4 5.13 7.13 2 11 2C11.34 2 11.67 2.03 12 2.08C12.33 2.03 12.66 2 13 2C16.87 2 20 5.13 20 9C20 16 12 22 12 22Z" fill="#1B4332"/>
+          <path d="M12 22V8" stroke="#40916C" stroke-width="1.5" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <span class="logo-text">Crop<span>Doc</span></span>
+    </div>
+    <h1>Privacy <em>Policy</em></h1>
+    <p class="header-sub">How CropDoc collects, uses, and protects your information</p>
+    <span class="effective-badge">Effective: June 2025</span>
+  </div>
+</header>
+
+<!-- ── Academic band ───────────────────────────────────────────────── -->
+<div class="academic-band">
+  <p>
+    Submitted by <strong>Easrin Mahjabin Suhani</strong> &nbsp;|&nbsp; ID: <strong>11220320875</strong>
+    &nbsp;|&nbsp; Course: <strong>Field Work – Industrial Training (CSE-4100)</strong>
+  </p>
+</div>
+
+<!-- ── Body ───────────────────────────────────────────────────────── -->
+<div class="page-wrap">
+
+  <!-- Botanical divider -->
+  <div class="botanical">
+    <div class="botanical-line"></div>
+    <svg width="36" height="36" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <circle cx="18" cy="18" r="17" stroke="#40916C" stroke-width="1"/>
+      <path d="M18 8 Q24 14 18 20 Q12 26 18 32" stroke="#D4A017" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+      <path d="M18 14 Q22 18 18 22" stroke="#40916C" stroke-width="1" fill="none" stroke-linecap="round"/>
+      <circle cx="18" cy="18" r="2" fill="#D4A017"/>
+    </svg>
+    <div class="botanical-line"></div>
+  </div>
+
+  <!-- Intro -->
+  <div class="intro-block">
+    Welcome to <strong>CropDoc</strong> — an AI-powered crop disease detection and plant care management application developed as part of an industrial training field project. This Privacy Policy explains what data we collect, how we use it, and your rights as a user. By using CropDoc, you agree to the practices described here.
+  </div>
+
+  <!-- 1. Information We Collect -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">1</div>
+      <h2>Information We Collect</h2>
+    </div>
+    <p>CropDoc collects only the data necessary to provide its core features — disease detection, plant care reminders, and scan history. We do not sell or share your data with third parties for advertising purposes.</p>
+    <div class="cards-grid">
+      <div class="info-card">
+        <span class="card-icon">📷</span>
+        <h3>Camera & Images</h3>
+        <p>Leaf images you capture or upload for disease detection. Images are processed by our AI model and stored in your scan history.</p>
+      </div>
+      <div class="info-card">
+        <span class="card-icon">👤</span>
+        <h3>Account Information</h3>
+        <p>Your name, email address, and profile photo when you register via email or Google Sign-In.</p>
+      </div>
+      <div class="info-card">
+        <span class="card-icon">🌿</span>
+        <h3>Plant & Reminder Data</h3>
+        <p>Plant names, care schedules, and reminder preferences you create within the app.</p>
+      </div>
+      <div class="info-card">
+        <span class="card-icon">📊</span>
+        <h3>Scan History</h3>
+        <p>Detection results including disease name, plant type, confidence score, and scan date.</p>
+      </div>
+    </div>
+  </div>
+
+  <hr class="thin-rule"/>
+
+  <!-- 2. How We Use Your Information -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">2</div>
+      <h2>How We Use Your Information</h2>
+    </div>
+    <p>Your information is used exclusively to deliver and improve the CropDoc experience:</p>
+    <ul class="policy-list">
+      <li>Analyzing leaf images through our machine learning model to detect crop diseases and provide treatment recommendations.</li>
+      <li>Storing your scan history so you can track your crops' health over time.</li>
+      <li>Sending push notifications for plant care reminders such as watering, fertilizing, and inspection schedules.</li>
+      <li>Authenticating your identity securely using Firebase Authentication (email/password or Google Sign-In).</li>
+      <li>Improving model accuracy and app performance through anonymized, aggregated usage data.</li>
+    </ul>
+  </div>
+
+  <hr class="thin-rule"/>
+
+  <!-- 3. Data Storage & Security -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">3</div>
+      <h2>Data Storage &amp; Security</h2>
+    </div>
+    <div class="highlight-box">
+      <strong>Your data is stored securely on Google Firebase (Cloud Firestore and Firebase Storage)</strong>, which provides industry-standard encryption at rest and in transit. CropDoc does not operate its own data servers.
+    </div>
+    <p>We apply the following security measures:</p>
+    <ul class="policy-list">
+      <li>All data transmitted between the app and Firebase is encrypted using TLS/HTTPS.</li>
+      <li>Firebase Security Rules restrict access so users can only read and write their own data.</li>
+      <li>Cached Firestore data is cleared from the device upon sign-out.</li>
+      <li>Google Sign-In tokens are handled by the official Google Sign-In SDK and are never stored in plain text.</li>
+    </ul>
+  </div>
+
+  <hr class="thin-rule"/>
+
+  <!-- 4. Camera & Media Permissions -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">4</div>
+      <h2>Camera &amp; Media Permissions</h2>
+    </div>
+    <p>CropDoc requests access to your device camera and photo library solely to capture or select leaf images for disease detection. We do not access your camera or gallery in the background, and we do not upload images to any external server other than your own Firebase Storage bucket associated with your account.</p>
+    <div class="warn-box">
+      ⚠️ You may revoke camera permission at any time through your device settings. Doing so will disable the scan feature but will not affect other app functionality.
+    </div>
+  </div>
+
+  <hr class="thin-rule"/>
+
+  <!-- 5. Notifications -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">5</div>
+      <h2>Push Notifications</h2>
+    </div>
+    <p>CropDoc sends local push notifications to remind you of plant care tasks (watering, fertilizing, inspection, pruning, and repotting). These notifications are scheduled entirely on-device using <strong>flutter_local_notifications</strong> and do not involve any remote notification server or third-party messaging service.</p>
+    <p>You can enable or disable notifications at any time from the Settings screen within the app or through your device's system notification settings.</p>
+  </div>
+
+  <hr class="thin-rule"/>
+
+  <!-- 6. Third-Party Services -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">6</div>
+      <h2>Third-Party Services</h2>
+    </div>
+    <p>CropDoc integrates with the following third-party services, each governed by their own privacy policies:</p>
+    <ul class="policy-list">
+      <li><strong>Firebase Authentication</strong> — Google LLC — secure user identity management.</li>
+      <li><strong>Cloud Firestore</strong> — Google LLC — cloud database for scan history and plant data.</li>
+      <li><strong>Firebase Storage</strong> — Google LLC — cloud storage for captured leaf images.</li>
+      <li><strong>Google Sign-In</strong> — Google LLC — OAuth-based social authentication.</li>
+    </ul>
+    <p>We do not integrate any advertising SDKs, analytics SDKs beyond Firebase, or data brokers.</p>
+  </div>
+
+  <hr class="thin-rule"/>
+
+  <!-- 7. Data Retention & Deletion -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">7</div>
+      <h2>Data Retention &amp; Deletion</h2>
+    </div>
+    <p>Your data is retained as long as your account remains active. You may delete individual scan records directly within the app at any time. You may also clear your entire scan history from the Settings screen.</p>
+    <div class="highlight-box">
+      To request complete account deletion, including all associated images, scan records, and profile data, please contact us at the address provided below. We will process your request within 30 days.
+    </div>
+  </div>
+
+  <hr class="thin-rule"/>
+
+  <!-- 8. Children's Privacy -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">8</div>
+      <h2>Children's Privacy</h2>
+    </div>
+    <p>CropDoc is not directed at children under the age of 13. We do not knowingly collect personal information from children. If you believe a child has provided us with personal data, please contact us so we can delete it promptly.</p>
+  </div>
+
+  <hr class="thin-rule"/>
+
+  <!-- 9. Changes -->
+  <div class="section">
+    <div class="section-header">
+      <div class="section-num">9</div>
+      <h2>Changes to This Policy</h2>
+    </div>
+    <p>We may update this Privacy Policy from time to time to reflect changes in our practices or applicable law. When we do, we will update the effective date at the top of this page. Continued use of CropDoc after changes are posted constitutes your acceptance of the revised policy.</p>
+  </div>
+
+
+<!-- ── Footer ─────────────────────────────────────────────────────── -->
+<footer>
+  <p>
+    <strong>CropDoc</strong> &nbsp;·&nbsp; Privacy Policy &nbsp;·&nbsp; &copy; 2025<br/>
+    Developed by <strong>Easrin Mahjabin Suhani</strong> (ID: 11220320875)<br/>
+    Field Work – Industrial Training &nbsp;·&nbsp; Course Code: CSE-4100
+  </p>
+</footer>
+
+<script>
+  function openGitHub(e) {
+    e.preventDefault();
+    // ── Replace this URL with your actual GitHub repository link ──
+    var repoUrl = 'https://github.com/YOUR_USERNAME/cropdoc';
+    window.open(repoUrl, '_blank', 'noopener,noreferrer');
+  }
+</script>
+
+</body>
+</html>
